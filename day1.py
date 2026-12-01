@@ -11,5 +11,4 @@ with open ("input.txt", "r") as file:
     count = 1
     for key, value in top3:
         count = count * int(key)
-        print(count)
     print(count)
