@@ -22,7 +22,6 @@ for r1,c1 in corners:
         c3 = c1 - (r2-r1)
         r4 = r2 + (c2-c1)
         c4 = c2 - (r2-r1)
-        points = [(r1,c1), (r2,c2), (r3,c3), (r4,c4)]
 
         if (r3,c3) in corners and (r4,c4) in corners:
             points = [(r1,c1), (r2,c2), (r3,c3), (r4,c4)]

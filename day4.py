@@ -12,8 +12,6 @@ def check_slice(slice, pattern):
             return False
     return True
 
-
-
 with open ("input.txt", "r") as file:
     sum = 0
     pattern = []
